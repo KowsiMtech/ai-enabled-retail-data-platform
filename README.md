@@ -1,16 +1,16 @@
-AI-Enabled Enterprise Retail Data & Intelligence Platform
+# AI-Enabled Enterprise Retail Data & Intelligence Platform
 
 ![Project Status](https://img.shields.io/badge/Status-In_Development-orange)
 
-Project Overview
+## Project Overview
 
 An enterprise-grade Azure Databricks platform under development, designed to integrate Data Engineering, Machine Learning, Generative AI, RAG, Agentic AI, MCP, and intelligent automation using real-world APIs, historical retail datasets, and realistic synthetic data.
 
 The platform aims to deliver scalable, governed, and intelligent data processing while enabling AI-assisted analytics, data discovery, and operational automation.
 
-Project Objectives
+## Project Objectives
 
-Data Engineering
+### Data Engineering
 
 - Metadata-driven ingestion and pipeline orchestration
 - Scalable distributed data processing
@@ -20,7 +20,7 @@ Data Engineering
 - Data contracts, validation, and quarantine management
 - Idempotent processing, audit logging, and recovery
 
-Metadata Management & Data Discovery
+### Metadata Management & Data Discovery
 
 - AI-powered metadata management and enrichment
 - Intelligent dataset discovery and semantic search
@@ -28,14 +28,14 @@ Metadata Management & Data Discovery
 - Data catalog, lineage, and impact analysis
 - Data classification, privacy, and governance
 
-Machine Learning
+### Machine Learning
 
 - Intelligent data quality and anomaly detection
 - Sales and demand forecasting
 - Customer segmentation and predictive analytics
 - Model training, evaluation, and drift monitoring
 
-Generative AI
+### Generative AI
 
 - AI-assisted SQL generation, optimization, and debugging
 - Natural language querying and business insights
@@ -43,7 +43,7 @@ Generative AI
 - Embeddings, vector search, and enterprise knowledge retrieval
 - AI-assisted pipeline development and documentation
 
-Agentic AI & Intelligent Automation
+### Agentic AI & Intelligent Automation
 
 - AI agents for pipeline monitoring and troubleshooting
 - Automated root cause analysis and recovery recommendations
@@ -53,7 +53,7 @@ Agentic AI & Intelligent Automation
 - Human-in-the-loop approval and governed recovery
 - Agent audit logging and AI response traceability
 
-Security, Governance & Operations
+### Security, Governance & Operations
 
 - Unity Catalog and role-based access control
 - PII protection, secrets management, and AI guardrails
@@ -62,29 +62,30 @@ Security, Governance & Operations
 - AI evaluation, observability, and cost optimization
 - Automated testing, CI/CD, and deployment
 
-Planned Architecture
+## Planned Architecture
 
-Data Sources → Metadata-driven Ingestion → Raw Layer → Processed Layer → Aggregated Layer → ML & AI Services → Agentic AI & MCP → Intelligent Applications
+**Data Sources → Metadata-driven Ingestion → Raw Layer → Processed Layer → Aggregated Layer → ML & AI Services → Agentic AI & MCP → Intelligent Applications**
 
 Security, governance, quality, observability, and automation are integrated across all layers.
 
-Planned Technology Stack
+## Planned Technology Stack
 
-Category| Technologies
-Cloud Platform| Microsoft Azure
-Data Engineering| Azure Databricks, ADLS Gen2, Delta Lake
-Programming| Python, PySpark, SQL
-Data Governance| Unity Catalog
-Machine Learning| scikit-learn, MLflow
-Generative AI| Ollama, Azure OpenAI, Databricks Mosaic AI
-RAG & Vector Search| LangChain, Sentence Transformers, FAISS
-Agentic AI| LangGraph, Tool Calling, MCP Python SDK
-Application Development| FastAPI, Streamlit
-Testing & Validation| Pytest, Pydantic
-DevOps| Git, GitHub Actions, CI/CD
-Security| Microsoft Entra ID, Azure Key Vault
+| Category | Technologies |
+|---|---|
+| Cloud Platform | Microsoft Azure |
+| Data Engineering | Azure Databricks, ADLS Gen2, Delta Lake |
+| Programming | Python, PySpark, SQL |
+| Data Governance | Unity Catalog |
+| Machine Learning | scikit-learn, MLflow |
+| Generative AI | Ollama, Azure OpenAI, Databricks Mosaic AI |
+| RAG & Vector Search | LangChain, Sentence Transformers, FAISS |
+| Agentic AI | LangGraph, Tool Calling, MCP Python SDK |
+| Application Development | FastAPI, Streamlit |
+| Testing & Validation | Pytest, Pydantic |
+| DevOps | Git, GitHub Actions, CI/CD |
+| Security | Microsoft Entra ID, Azure Key Vault |
 
-Current Progress
+## Current Progress
 
 - [x] Initial Unity Catalog and schema setup
 - [x] Basic metadata table setup
@@ -102,7 +103,7 @@ Current Progress
 - [ ] MLOps and LLMOps
 - [ ] Security, observability, testing, and deployment
 
-Engineering Principles
+## Engineering Principles
 
 - Metadata-driven and configuration-driven architecture
 - Modular, reusable, and scalable components
@@ -113,7 +114,7 @@ Engineering Principles
 - Cost-conscious development and deployment
 - Continuous testing, evaluation, and improvement
 
-Project Status
+## Project Status
 
 Actively under development. Features will be implemented, tested, evaluated, and documented incrementally.
 
