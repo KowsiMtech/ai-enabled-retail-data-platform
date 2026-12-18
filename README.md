@@ -1,6 +1,6 @@
 AI-Enabled Enterprise Retail Data & Intelligence Platform
 
-"Project Status" (https://img.shields.io/badge/Status-In_Development-orange)
+![Project Status](https://img.shields.io/badge/Status-In_Development-orange)
 
 Project Overview
 
